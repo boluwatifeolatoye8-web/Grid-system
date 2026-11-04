@@ -1,0 +1,22 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.grid-container{
+    margin-top: 20px;
+    border: 2px solid goldenrod;
+    padding: 50px 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    /* column-gap: 20px; */
+    /* row-gap: 20px; */
+    grid-template-rows: 1fr 1fr 1fr 1fr;
+}
+.grid-items{
+    margin: 10px;
+    background-color: forestgreen;
+    border-radius: 10px 60px  ;
+    border: 2px solid goldenrod;
+    padding: 100px 50px;
+}
